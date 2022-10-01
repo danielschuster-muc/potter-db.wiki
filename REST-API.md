@@ -26,5 +26,22 @@ To access data from the API you need to make a GET request to one of the followi
 - `v1/spells` (list all spells)
 - `v1/spells/:slug` (show a specific spell)
 
-# Searching and filtering 
-You can also search and filter collections. 
+# Filtering, Sorting and Pagination
+You can also filter and paginate the results of collections via query params
+
+## Filtering
+We use Ransack to filter the results. Checkout the [list of search matchers](https://activerecord-hackery.github.io/ransack/getting-started/search-matches/). 
+### Example
+`v1/characters?filter[name_cont_any]=Harry` to filter by the name `Harry`.
+
+## Sorting
+You can also sort the results by a specific field. Add a minus before the field to sort descending. 
+### Example
+`v1/characters?sort=name` (sort all characters by name)
+
+## Pagination
+To paginate the results use the following query params: 
+- `page[number=1]`
+- `page[size]=5`
+### Example: 
+`v1/characters?page[number=10]&page[size=20]` (display the result of page 10 with 20 results per page)
