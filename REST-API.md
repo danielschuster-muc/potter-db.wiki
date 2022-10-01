@@ -43,5 +43,5 @@ You can also sort the results by a specific field. Add a minus before the field 
 To paginate the results use the following query params:
 - `page[number=1]`
 - `page[size]=5`
-### Example: 
+### Example
 `v1/characters?page[number=10]&page[size=20]` (display the result of page 10 with 20 results per page)
