@@ -30,7 +30,7 @@ To access data from the API you need to make a GET request to one of the followi
 You can also filter and paginate the results of collections via query params
 
 ## Filtering
-We use Ransack to filter the results. Checkout the [list of search matchers](https://activerecord-hackery.github.io/ransack/getting-started/search-matches/). 
+We use Ransack to filter the results. Checkout their [list of search matchers](https://activerecord-hackery.github.io/ransack/getting-started/search-matches/). 
 ### Example
 `v1/characters?filter[name_cont_any]=Harry` to filter by the name `Harry`.
 
@@ -40,7 +40,7 @@ You can also sort the results by a specific field. Add a minus before the field 
 `v1/characters?sort=name` (sort all characters by name)
 
 ## Pagination
-To paginate the results use the following query params: 
+To paginate the results use the following query params:
 - `page[number=1]`
 - `page[size]=5`
 ### Example: 
