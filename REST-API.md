@@ -1,7 +1,7 @@
 # General
 The Potter DB REST API is a json api which follows the specifications of the [JSON:API](https://jsonapi.org/).
 
-# API Routes
+# Endpoints
 To access data from the API you need to make a GET request to one of the followings endpoints.
 
 ## Books 
