@@ -1,2 +1,2 @@
-[API](https://api.potterdb.com) - [Website](https://potterdb.com) - Copyright © Potter DB 2022
+[Website](https://potterdb.com) - [API](https://api.potterdb.com) - [Documentation](https://docs.potterdb.com) - Copyright © Potter DB 2022
 
